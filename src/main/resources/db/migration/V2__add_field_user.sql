@@ -1,0 +1,5 @@
+BEGIN;
+ALTER TABLE "users"
+    ADD COLUMN "birthdate" DATE,
+    ADD COLUMN "is_agree" BOOLEAN NOT NULL DEFAULT FALSE;
+COMMIT;

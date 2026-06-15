@@ -1,0 +1,4 @@
+BEGIN;
+ALTER TABLE recipes
+    ADD COLUMN category VARCHAR(50);
+COMMIT;
